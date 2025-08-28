@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Portfolio</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<style>
+  html{scroll-behavior:smooth;}
+  body{font-family:'Segoe UI', Tahoma, sans-serif;}
+  section{padding:80px 0;}
+  .card:hover{transform:translateY(-5px); box-shadow:0 8px 20px rgba(0,0,0,0.3); transition:0.3s;}
+  .social-icons a:hover{transform:scale(1.2); transition:0.3s;}
+</style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top bg-primary">
+  <div class="container">
+  <a class="navbar-brand">Rana Portfolio</a>
+  <div class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto">
+      <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+      <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+      <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+  </div>
+  </div>
+  </nav>
+
+<section id="about" class="bg-light text-center">
+  <div class="container">
+  <h2>About Me</h2>
+  <p> Software Engineer & Web Developer </p>
+  </div>
+</section>
+
+<section id="projects" class="text-center bg-white">
+  <div class="container">
+    <h2>Projects</h2>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-4"><div class="card h-100 shadow-sm"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTh-xYz-grWSM59bE0V2mVIlZDDVoL-Eji-hA&s" class="card-img-top"><div class="card-body"><h5>First Project</h5></div></div></div>
+      <div class="col-md-4"><div class="card h-100 shadow-sm"><img src="https://media.istockphoto.com/id/1363205770/photo/word-css-on-wooden-desk-and-laptop.jpg?s=1024x1024&w=is&k=20&c=ZBIeGd9BQcS5etYnnYyc0IzQtVbMla8fxNoaTDR_Tfs=" class="card-img-top"><div class="card-body"><h5>Second Project</h5></div></div></div>
+      <div class="col-md-4"><div class="card h-100 shadow-sm"><img src="https://media.istockphoto.com/id/1284271878/photo/javascript-inscription-against-laptop-and-code-background-learn-javascript-programming.jpg?s=1024x1024&w=is&k=20&c=iGiUPCesPFZq06F0eE_I72w5Z7dW_LgUeciGmyONLcM=" class="card-img-top"><div class="card-body"><h5>Third Project</h5></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="bg-light text-center">
+  <div class="container">
+    <h2>Contact</h2>
+    <form class="mx-auto mb-4" style="max-width:400px;">
+      <input class="form-control mb-2" type="text" placeholder="Name">
+      <input class="form-control mb-2" type="email" placeholder="Email">
+      <textarea class="form-control mb-2" rows="3" placeholder="Message"></textarea>
+      <button class="btn btn-primary w-100">Send</button>
+    </form>
+    <div class="d-flex justify-content-center gap-3 social-icons">
+      <a href="mailto:ranamahde9@mail.com"><i class="bi bi-envelope-fill fs-4 text-primary"></i></a>
+      <a href="tel:0530715385"><i class="bi bi-telephone-fill fs-4 text-success"></i></a>
+      <a href="https://www.linkedin.com/in/rana-mahde-215102228/"><i class="bi bi-linkedin fs-4 text-info"></i></a>
+      <a href="https://github.com/RanaMahdi"><i class="bi bi-github fs-4"></i></a>
+      <a href="https://wa.me/0530715385" target="_blank"><i class="bi bi-whatsapp fs-4 text-success"></i></a>
+    </div>
+  </div>
+  <div>   <p class="mb-0">© 2025 All Rights Reserved | Designed by Rana</p></div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
